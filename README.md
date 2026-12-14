@@ -2,7 +2,7 @@
 
 ![Noble-Spark-Browser](assets/hero.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Noble-Spark-Browser&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Noble-Spark-Browser banner" />
+
 # Noble-Spark-Browser
 > Unlocked Browser — a local-first static project site for an authorization-first browser-testing toolkit.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
