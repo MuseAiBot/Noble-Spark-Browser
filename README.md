@@ -1,7 +1,5 @@
 <div align="center">
 
-![Noble-Spark-Browser](assets/hero.svg)
-
 
 # Noble-Spark-Browser
 > Unlocked Browser — a local-first static project site for an authorization-first browser-testing toolkit.
